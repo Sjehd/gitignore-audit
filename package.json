@@ -1,0 +1,21 @@
+{
+  "name": "gitignore-audit",
+  "version": "1.0.0",
+  "description": "Audit .gitignore files for common secrets and generated files.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "gitignore-audit": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/audit.js && node --check bin/cli.js && npm test"
+  }
+}
